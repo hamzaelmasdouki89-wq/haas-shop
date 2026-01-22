@@ -1,0 +1,17 @@
+$primary: #fbbf24;
+$secondary: #15214c;
+$success: #fdd97c;
+$info: #f1f5f9;
+$light: #fff;
+[type="search"]::-webkit-search-cancel-button,
+[type="search"]::-webkit-search-decoration {
+  -webkit-appearance: none;
+  appearance: none;
+}
+input[type="search"] {
+  width: 17rem;
+}
+input[type="number"] {
+  width: 5rem;
+}
+@import "../node_modules/bootstrap//scss/bootstrap.scss";
